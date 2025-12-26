@@ -1,0 +1,31 @@
+
+{
+  "expo": {
+    "name": "Alisher App",
+    "slug": "alisher-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "Akbarov-team",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#020617"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.akbarovteam.alisherapp"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#020617"
+      },
+      "package": "com.akbarovteam.alisherapp"
+    },
+    "web": {
+      "favicon": "./assets/icon.png"
+    }
+  }
+}

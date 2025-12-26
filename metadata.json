@@ -1,0 +1,7 @@
+{
+  "name": "ExpoForge AI",
+  "description": "An advanced AI-powered architect for React Native and Expo projects. Plan architectures, generate production-ready components, and debug mobile application logic with Gemini 3 Pro.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
